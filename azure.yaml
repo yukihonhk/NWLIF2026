@@ -1,0 +1,7 @@
+name: nwlif-ai-assessment
+services:
+  web:
+    project: .
+    dist: dist
+    language: ts
+    host: staticwebapp
